@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<module-content version="12.8">
+    <module id="ae023580-84f0-497c-bd9a-0c08bac7e05a" name="Bank_Server">
+        <resource path="AppServer" publish="true"/>
+    </module>
+</module-content>

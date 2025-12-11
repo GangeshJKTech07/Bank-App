@@ -1,0 +1,331 @@
+[10/09/2025 22:47:09] [INFO]: AccountServices class initialized
+[10/09/2025 22:47:10] [INFO]: getAccountDetails - AcctNum: 1081
+[10/09/2025 22:47:10] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1081,
+    "CustId": 4,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "fghj",
+    "TransferLimit": 6789,
+    "Balance": 0
+  }
+}
+----------------------------------------
+[10/09/2025 22:47:10] [INFO]: AccountServices class destroyed
+[10/09/2025 22:47:18] [INFO]: AccountServices class initialized
+[10/09/2025 22:47:18] [INFO]: getAccountDetails - AcctNum: 1084
+[10/09/2025 22:47:18] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1084,
+    "CustId": 4,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "GHJK",
+    "TransferLimit": 0,
+    "Balance": 0
+  }
+}
+----------------------------------------
+[10/09/2025 22:47:18] [INFO]: AccountServices class destroyed
+[10/09/2025 22:47:26] [INFO]: AccountServices class initialized
+[10/09/2025 22:47:26] [INFO]: getAccountDetails - AcctNum: 1076
+[10/09/2025 22:47:26] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1076,
+    "CustId": 4,
+    "AccountType": "Loan",
+    "AccountSubType": "Personal",
+    "BranchCode": "ghj",
+    "RateOfInterest": 5.5,
+    "TotalLoanAmount": 893,
+    "LoanDuration": 5,
+    "BalanceAmount": 893,
+    "PrincipalAmt": 700.0
+  }
+}
+----------------------------------------
+[10/09/2025 22:47:26] [INFO]: AccountServices class destroyed
+[10/09/2025 22:47:31] [INFO]: AccountServices class initialized
+[10/09/2025 22:47:31] [INFO]: getAccountDetails - AcctNum: 1084
+[10/09/2025 22:47:31] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1084,
+    "CustId": 4,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "GHJK",
+    "TransferLimit": 0,
+    "Balance": 0
+  }
+}
+----------------------------------------
+[10/09/2025 22:47:31] [INFO]: AccountServices class destroyed
+[10/09/2025 22:47:36] [INFO]: AccountServices class initialized
+[10/09/2025 22:47:36] [INFO]: getAccountDetails - AcctNum: 1083
+[10/09/2025 22:47:36] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1083,
+    "CustId": 4,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "FGHJ",
+    "TransferLimit": 0,
+    "Balance": 0
+  }
+}
+----------------------------------------
+[10/09/2025 22:47:36] [INFO]: AccountServices class destroyed
+[10/09/2025 22:47:46] [INFO]: AccountServices class initialized
+[10/09/2025 22:48:03] [INFO]: AccountServices class destroyed
+[10/09/2025 22:48:11] [INFO]: AccountServices class initialized
+[10/09/2025 22:49:33] [INFO]: AccountServices class destroyed
+[10/09/2025 22:50:16] [INFO]: AccountServices class initialized
+[10/09/2025 22:50:18] [INFO]: AccountServices class destroyed
+[10/09/2025 22:54:02] [INFO]: AccountServices class initialized
+[10/09/2025 22:54:02] [INFO]: createAccount - Start
+[10/09/2025 22:54:02] [INFO]: createAccount - Type: Saving
+[10/09/2025 22:54:02] [INFO]: createSavingAccount - Start
+[10/09/2025 22:54:02] [INFO]: Customer exists - CustID: 4
+[10/09/2025 22:54:02] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1085,
+    "CustId": 4,
+    "AccountType": "SAVING",
+    "AccountSubType": "Regular",
+    "TransferLimit": 0.0
+  }
+}
+----------------------------------------
+[10/09/2025 22:54:02] [INFO]: Saving account created - AcctNum: 1085
+[10/09/2025 22:54:02] [INFO]: createAccount - Success, AcctNum=1085
+[10/09/2025 22:54:02] [INFO]: AccountServices class destroyed
+[10/09/2025 22:54:07] [INFO]: AccountServices class initialized
+[10/09/2025 22:54:07] [INFO]: getAccountDetails - AcctNum: 1085
+[10/09/2025 22:54:08] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1085,
+    "CustId": 4,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "aqwsd",
+    "TransferLimit": 0,
+    "Balance": 0
+  }
+}
+----------------------------------------
+[10/09/2025 22:54:08] [INFO]: AccountServices class destroyed
+[10/09/2025 22:54:16] [INFO]: AccountServices class initialized
+[10/09/2025 22:54:16] [INFO]: getAccountDetails - AcctNum: 1076
+[10/09/2025 22:54:16] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1076,
+    "CustId": 4,
+    "AccountType": "Loan",
+    "AccountSubType": "Personal",
+    "BranchCode": "ghj",
+    "RateOfInterest": 5.5,
+    "TotalLoanAmount": 893,
+    "LoanDuration": 5,
+    "BalanceAmount": 893,
+    "PrincipalAmt": 700.0
+  }
+}
+----------------------------------------
+[10/09/2025 22:54:16] [INFO]: AccountServices class destroyed
+[10/09/2025 22:54:24] [INFO]: AccountServices class initialized
+[10/09/2025 22:54:24] [INFO]: getAccountDetails - AcctNum: 1085
+[10/09/2025 22:54:24] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1085,
+    "CustId": 4,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "aqwsd",
+    "TransferLimit": 0,
+    "Balance": 0
+  }
+}
+----------------------------------------
+[10/09/2025 22:54:24] [INFO]: AccountServices class destroyed
+[10/09/2025 22:54:55] [INFO]: AccountServices class initialized
+[10/09/2025 22:54:55] [INFO]: getAccountDetails - AcctNum: 1085
+[10/09/2025 22:54:55] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1085,
+    "CustId": 4,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "aqwsd",
+    "TransferLimit": 0,
+    "Balance": 45555
+  }
+}
+----------------------------------------
+[10/09/2025 22:54:55] [INFO]: AccountServices class destroyed
+[10/09/2025 22:55:02] [INFO]: AccountServices class initialized
+[10/09/2025 22:55:02] [INFO]: getAccountDetails - AcctNum: 1085
+[10/09/2025 22:55:02] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1085,
+    "CustId": 4,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "aqwsd",
+    "TransferLimit": 0,
+    "Balance": 45555
+  }
+}
+----------------------------------------
+[10/09/2025 22:55:03] [INFO]: AccountServices class destroyed
+[10/09/2025 22:55:10] [INFO]: AccountServices class initialized
+[10/09/2025 22:55:10] [INFO]: updateAccount - Start
+[10/09/2025 22:55:10] [INFO]: updateSavingAccount - AcctNum: 1085
+[10/09/2025 22:55:10] [INFO]: Saving account updated - AcctNum: 1085
+[10/09/2025 22:55:10] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1085,
+    "Updated": true
+  }
+}
+----------------------------------------
+[10/09/2025 22:55:10] [INFO]: updateAccount - Success
+[10/09/2025 22:55:10] [INFO]: AccountServices class destroyed
+[10/09/2025 22:55:14] [INFO]: AccountServices class initialized
+[10/09/2025 22:55:14] [INFO]: getAccountDetails - AcctNum: 1085
+[10/09/2025 22:55:14] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1085,
+    "CustId": 4,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "aqwsd",
+    "TransferLimit": 5555,
+    "Balance": 45555
+  }
+}
+----------------------------------------
+[10/09/2025 22:55:14] [INFO]: AccountServices class destroyed
+[10/09/2025 22:55:24] [INFO]: AccountServices class initialized
+[10/09/2025 22:55:24] [INFO]: deleteAccounts - CustID: 4, Accounts: 1085
+[10/09/2025 22:55:24] [INFO]: Account deleted - AcctNum: 1085, Type: Saving
+[10/09/2025 22:55:24] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "message": "1 account(s) deleted successfully",
+    "deletedCount": 1
+  }
+}
+----------------------------------------
+[10/09/2025 22:55:31] [INFO]: AccountServices class destroyed

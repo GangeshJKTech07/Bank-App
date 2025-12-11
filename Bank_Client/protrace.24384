@@ -1,0 +1,82 @@
+=====================================================
+PROGRESS stack trace as of Mon Sep 29 22:24:48 2025
+=====================================================
+
+Progress OpenEdge Release 12.8 build 1207 on WINNT 
+
+Startup parameters:
+-pf C:\Progress\OpenEdge\startup.pf,-cpinternal ISO8859-1,-cpstream ISO8859-1,-cpcoll Basic,-cpcase Basic,-d mdy,-numsep 44,-numdec 46,(end .pf),-s 200,-mmax 65534,-T C:/OpenEdge/WRK,-db C:\Users\Gangesh.chaurasiya\Progress\Developer Studio 12.8\workspace\Bank_Server\Bank_DB.db,-H localhost,-debugalert,-rereadnolock,-inp 16000,-tok 4000,-nosplash,-p C:\Progress\OpenEdge\oeide\eclipse\plugins\com.openedge.pdt.debug.core_12.8.0.00\abl\_debuglauncher.p
+
+Exception code: C0000005 ACCESS_VIOLATION
+Fault address:  00007FFA3E700BFA 01:00000000003CFBFA C:\Progress\OpenEdge\bin\prow.dll
+
+Registers:
+RAX:0000000000000000
+RBX:0000000000000000
+RCX:00000149DD5E93B0
+RDX:0000000000000000
+RSI:0000000000000000
+RDI:0000000000000001
+R8 :0000000000000000
+R9 :00000149DB78C2A0
+R10:00000149DB7C1FE8
+R11:0000001CD18FEEB8
+R12:0000000000000000
+R13:00007FFA3F168100
+R14:0000000000000000
+R15:00000149DD483408
+CS:RIP:0033:00007FFA3E700BFA
+SS:RSP:002B:0000001CD18FED30  RBP:00000149DD5E93B0
+DS:002B  ES:002B  FS:0053  GS:002B
+Flags:00010246
+
+
+Debugging dll: C:\Progress\OpenEdge\bin\DBGHELP.DLL
+Symbol Path:
+ C:\Progress\OpenEdge\bin;C:\Progress\OpenEdge\pdbfiles
+
+
+Call Stack:
+Address           Frame
+00007FFA3E700BFA  0000001CD18FED90  utalignedfree+44EBA
+00007FFA3E6FB767  0000001CD18FEE20  utalignedfree+3FA27
+00007FFA3E3FA83D  0000001CD18FEEB0  dsmObjectTruncate+19D3D
+00007FFA3E755E1B  0000001CD18FEFC0  utalignedfree+9A0DB
+00007FFA3E811FC5  0000001CD18FF010  utalignedfree+156285
+00007FFA3E813F52  0000001CD18FF040  utalignedfree+158212
+00007FFA3E813DF3  0000001CD18FF070  utalignedfree+1580B3
+00007FFA3E7C429C  0000001CD18FF120  utalignedfree+10855C
+00007FFA3E7D009C  0000001CD18FF150  utalignedfree+11435C
+00007FFA3E5C6B4C  0000001CD18FF230  ProStartup+13634C
+00007FFA3EAAB87C  0000001CD18FF320  rcUpgradeRecord+E13FC
+00007FFA3E732935  0000001CD18FF350  utalignedfree+76BF5
+00007FFA3E73A69F  0000001CD18FF400  utalignedfree+7E95F
+00007FFA3E7C429C  0000001CD18FF4B0  utalignedfree+10855C
+00007FFA3E7D009C  0000001CD18FF4E0  utalignedfree+11435C
+00007FFA3E4493DA  0000001CD18FF510  Progress::ClrBridge::IProFromClr::operator=+78EA
+00007FFA3E3DF5AD  0000001CD18FF720  update_srvrLoggingLevel+1C30D
+00007FF6621A11BC  0000001CD18FF9B0  0001:00000000000001BC C:\Progress\OpenEdge\bin\prowin.exe
+00007FF6621A13F6  0000001CD18FF9F0  0001:00000000000003F6 C:\Progress\OpenEdge\bin\prowin.exe
+00007FFAE74E259D  0000001CD18FFA20  BaseThreadInitThunk+1D
+00007FFAE7FCAF78  0000001CD18FFAA0  RtlUserThreadStart+28
+
+
+** ABL Stack Trace **
+
+--> USER-INTERFACE-TRIGGER C:\Users\Gangesh.chaurasiya\Progress\Developer Studio 12.8\workspace\Bank_Client\Customer_Info.w at line 573  (C:\Users\Gangesh.chaurasiya\Progress\Developer Studio 12.8\workspace\Bank_Client\Customer_Info.r)
+    C:\Users\Gangesh.chaurasiya\Progress\Developer Studio 12.8\workspace\Bank_Client\Customer_Info.w at line 934  (C:\Users\Gangesh.chaurasiya\Progress\Developer Studio 12.8\workspace\Bank_Client\Customer_Info.r)
+    adecomm/_runcode.p at line 678  (adecomm/_runcode.r)
+    C:\Progress\OpenEdge\oeide\eclipse\plugins\com.openedge.pdt.debug.core_12.8.0.00\abl\_debuglauncher.p at line 109  (C:\Progress\OpenEdge\oeide\eclipse\plugins\com.openedge.pdt.debug.core_12.8.0.00\abl\_debuglauncher.p)
+
+** Persistent procedures/Classes **
+
+Handle  File Name
+001010  C:\Users\Gangesh.chaurasiya\Progress\Developer Studio 12.8\workspace\Bank_Server\CustServices.r
+
+** PROPATH **
+C:\Users\Gangesh.chaurasiya\Progress\Developer Studio 12.8\workspace\Bank_Client,C:\Progress\OpenEdge\gui\,C:\Progress\OpenEdge\gui\adecomm.pl,C:\Progress\OpenEdge\gui\adecomp.pl,C:\Progress\OpenEdge\gui\adedict.pl,C:\Progress\OpenEdge\gui\adeedit.pl,C:\Progress\OpenEdge\gui\adeicon.pl,C:\Progress\OpenEdge\gui\adeshar.pl,C:\Progress\OpenEdge\gui\adeuib.pl,C:\Progress\OpenEdge\gui\adeweb.pl,C:\Progress\OpenEdge\gui\adexml.pl,C:\Progress\OpenEdge\gui\dataadmin.pl,C:\Progress\OpenEdge\gui\prodict.pl,C:\Progress\OpenEdge\gui\protools.pl,C:\Progress\OpenEdge\gui\OpenEdge.Core.pl,C:\Progress\OpenEdge\gui\OpenEdge.BusinessLogic.pl,C:\Progress\OpenEdge\gui\netlib\OpenEdge.Net.pl,C:\Users\Gangesh.chaurasiya\Progress\Developer Studio 12.8\workspace\Bank_Server,C:\Progress\OpenEdge,C:\Progress\OpenEdge\bin,C:\Progress\OpenEdge\gui,C:\Progress\OpenEdge\gui\ablunit.apl,C:\Progress\OpenEdge\gui\adecomm.apl,C:\Progress\OpenEdge\gui\adedict.apl,C:\Progress\OpenEdge\gui\adeicon.apl,C:\Progress\OpenEdge\gui\dataadmin.apl,C:\Progress\OpenEdge\gui\OpenEdge.BusinessLogic.apl,C:\Progress\OpenEdge\gui\OpenEdge.Core.apl,C:\Progress\OpenEdge\gui\OpenEdge.ServerAdmin.apl,C:\Progress\OpenEdge\gui\prodict.apl,C:\Progress\OpenEdge\gui\adedesk.pl,C:\Progress\OpenEdge\gui\aderes.pl
+
+** Databases (logical/type/physical) **
+   Bank_DB             PROGRESS  C:\Users\Gangesh.chaurasiya\Progress\Developer Studio 12.8\workspace\Bank_Server\Bank_DB
+
+** End of Protrace **

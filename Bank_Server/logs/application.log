@@ -1,0 +1,1136 @@
+[10/20/2025 11:35:45] [INFO]: CustServices class initialized
+[10/20/2025 11:35:50] [INFO]: CustServices class initialized
+[10/20/2025 11:35:50] [INFO]: GetCustomer method called for CustID: 4
+[10/20/2025 11:35:50] [INFO]: Customer data retrieved successfully - CustID: 4
+[10/20/2025 11:35:50] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "CustID": 4,
+    "FirstName": "Gangesh",
+    "LastName": "Chaurasiya",
+    "Address1": "wde3h",
+    "Address2": "sd",
+    "EmailID": "gg@gmail.com",
+    "Phone": 222455,
+    "Mobile": 0,
+    "DOB": null,
+    "MaritalStatus": "Single",
+    "ZIPCode": null,
+    "City": null,
+    "State": "Delhi",
+    "Country": "India",
+    "Accounts": [
+      {
+        "AccNum": 1092,
+        "AccType": "Loan"
+      },
+      {
+        "AccNum": 1110,
+        "AccType": "Saving"
+      },
+      {
+        "AccNum": 1111,
+        "AccType": "Loan"
+      },
+      {
+        "AccNum": 1115,
+        "AccType": "Saving"
+      }
+    ]
+  }
+}
+----------------------------------------
+[10/20/2025 11:35:50] [INFO]: CustServices class destroyed
+[10/20/2025 11:36:07] [INFO]: CustServices class initialized
+[10/20/2025 11:36:28] [INFO]: AddCustomer called
+[10/20/2025 11:36:28] [INFO]: Customer added successfully - CustID: 80
+[10/20/2025 11:36:28] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "CustID": 80,
+    "message": "Customer added successfully"
+  }
+}
+----------------------------------------
+[10/20/2025 11:36:30] [INFO]: CustServices class destroyed
+[10/20/2025 11:36:34] [INFO]: CustServices class initialized
+[10/20/2025 11:36:41] [INFO]: CustServices class destroyed
+[10/20/2025 11:36:43] [INFO]: CustServices class initialized
+[10/20/2025 11:37:18] [INFO]: AddCustomer called
+[10/20/2025 11:37:18] [INFO]: Customer added successfully - CustID: 81
+[10/20/2025 11:37:18] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "CustID": 81,
+    "message": "Customer added successfully"
+  }
+}
+----------------------------------------
+[10/20/2025 11:37:21] [INFO]: CustServices class destroyed
+[10/20/2025 11:37:26] [INFO]: CustServices class initialized
+[10/20/2025 11:37:26] [INFO]: GetCustomer method called for CustID: 81
+[10/20/2025 11:37:26] [INFO]: Customer data retrieved successfully - CustID: 81
+[10/20/2025 11:37:26] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "CustID": 81,
+    "FirstName": "Gk",
+    "LastName": "Chaurasiya",
+    "Address1": "",
+    "Address2": "",
+    "EmailID": "",
+    "Phone": 0,
+    "Mobile": 0,
+    "DOB": null,
+    "MaritalStatus": "Divorced",
+    "ZIPCode": "LS11AA077",
+    "City": "Leeds",
+    "State": "England",
+    "Country": "UK",
+    "Accounts": [
+    ]
+  }
+}
+----------------------------------------
+[10/20/2025 11:37:26] [INFO]: CustServices class destroyed
+[10/20/2025 11:37:29] [INFO]: TxnServices class initialized
+[10/20/2025 11:37:35] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "response_type": "success",
+    "total_records": 2,
+    "data": [
+      {
+        "CustID": 43,
+        "FirstName": "khgkh",
+        "LastName": "jbikhb",
+        "EmailId": "",
+        "Mobile": "0",
+        "City": "",
+        "State": "",
+        "Country": "",
+        "DOB": "",
+        "MaritalStatus": "",
+        "Address1": "",
+        "Address2": "",
+        "ZIPCode": ""
+      },
+      {
+        "CustID": 81,
+        "FirstName": "Gk",
+        "LastName": "Chaurasiya",
+        "EmailId": "",
+        "Mobile": "0",
+        "City": "Leeds",
+        "State": "England",
+        "Country": "UK",
+        "DOB": "",
+        "MaritalStatus": "Divorced",
+        "Address1": "",
+        "Address2": "",
+        "ZIPCode": "LS11AA077"
+      }
+    ],
+    "message": "2 customers found"
+  }
+}
+----------------------------------------
+[10/20/2025 11:37:48] [INFO]: CustServices class initialized
+[10/20/2025 11:37:48] [INFO]: GetCustomer method called for CustID: 81
+[10/20/2025 11:37:48] [INFO]: Customer data retrieved successfully - CustID: 81
+[10/20/2025 11:37:48] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "CustID": 81,
+    "FirstName": "Gk",
+    "LastName": "Chaurasiya",
+    "Address1": "",
+    "Address2": "",
+    "EmailID": "",
+    "Phone": 0,
+    "Mobile": 0,
+    "DOB": null,
+    "MaritalStatus": "Divorced",
+    "ZIPCode": "LS11AA077",
+    "City": "Leeds",
+    "State": "England",
+    "Country": "UK",
+    "Accounts": [
+    ]
+  }
+}
+----------------------------------------
+[10/20/2025 11:37:48] [INFO]: CustServices class destroyed
+[10/20/2025 11:38:00] [INFO]: GetCustomer method called for CustID: 81
+[10/20/2025 11:38:00] [INFO]: Customer data retrieved successfully - CustID: 81
+[10/20/2025 11:38:00] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "CustID": 81,
+    "FirstName": "Gk",
+    "LastName": "Chaurasiya",
+    "Address1": "",
+    "Address2": "",
+    "EmailID": "",
+    "Phone": 0,
+    "Mobile": 0,
+    "DOB": null,
+    "MaritalStatus": "Divorced",
+    "ZIPCode": "LS11AA077",
+    "City": "Leeds",
+    "State": "England",
+    "Country": "UK",
+    "Accounts": [
+    ]
+  }
+}
+----------------------------------------
+[10/20/2025 11:38:13] [INFO]: AccountServices class initialized
+[10/20/2025 11:38:13] [INFO]: createAccount - Start
+[10/20/2025 11:38:13] [INFO]: createAccount - Type: Saving
+[10/20/2025 11:38:13] [INFO]: createSavingAccount - Start
+[10/20/2025 11:38:13] [INFO]: Customer exists - CustID: 81
+[10/20/2025 11:38:13] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1122,
+    "CustId": 81,
+    "AccountType": "SAVING",
+    "AccountSubType": "Regular",
+    "TransferLimit": 1000000.0
+  }
+}
+----------------------------------------
+[10/20/2025 11:38:13] [INFO]: Saving account created - AcctNum: 1122
+[10/20/2025 11:38:13] [INFO]: createAccount - Success, AcctNum=1122
+[10/20/2025 11:38:13] [INFO]: AccountServices class destroyed
+[10/20/2025 11:38:15] [INFO]: GetCustomer method called for CustID: 81
+[10/20/2025 11:38:15] [INFO]: Customer data retrieved successfully - CustID: 81
+[10/20/2025 11:38:15] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "CustID": 81,
+    "FirstName": "Gk",
+    "LastName": "Chaurasiya",
+    "Address1": "",
+    "Address2": "",
+    "EmailID": "",
+    "Phone": 0,
+    "Mobile": 0,
+    "DOB": null,
+    "MaritalStatus": "Divorced",
+    "ZIPCode": "LS11AA077",
+    "City": "Leeds",
+    "State": "England",
+    "Country": "UK",
+    "Accounts": [
+      {
+        "AccNum": 1122,
+        "AccType": "Saving"
+      }
+    ]
+  }
+}
+----------------------------------------
+[10/20/2025 11:38:17] [INFO]: TxnServices class initialized
+[10/20/2025 11:38:26] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "response_type": "success",
+    "total_records": 7,
+    "data": [
+      {
+        "CustID": 4,
+        "FirstName": "Gangesh",
+        "LastName": "Chaurasiya",
+        "EmailId": "gg@gmail.com",
+        "Mobile": "0",
+        "City": "",
+        "State": "Delhi",
+        "Country": "India",
+        "DOB": "",
+        "MaritalStatus": "Single",
+        "Address1": "wde3h",
+        "Address2": "sd",
+        "ZIPCode": ""
+      },
+      {
+        "CustID": 11,
+        "FirstName": "Ayush",
+        "LastName": "Chaurasiya",
+        "EmailId": "",
+        "Mobile": "0",
+        "City": "",
+        "State": "",
+        "Country": "",
+        "DOB": "",
+        "MaritalStatus": "",
+        "Address1": "",
+        "Address2": "",
+        "ZIPCode": ""
+      },
+      {
+        "CustID": 14,
+        "FirstName": "Gangesh",
+        "LastName": "Chaurasiya",
+        "EmailId": "gk@gmail.c",
+        "Mobile": "0",
+        "City": "New Delhi",
+        "State": "Delhi",
+        "Country": "India",
+        "DOB": "12\/12\/2004",
+        "MaritalStatus": "Single",
+        "Address1": "Noida",
+        "Address2": "Sec-63",
+        "ZIPCode": "110001086"
+      },
+      {
+        "CustID": 81,
+        "FirstName": "Gk",
+        "LastName": "Chaurasiya",
+        "EmailId": "",
+        "Mobile": "0",
+        "City": "Leeds",
+        "State": "England",
+        "Country": "UK",
+        "DOB": "",
+        "MaritalStatus": "Divorced",
+        "Address1": "",
+        "Address2": "",
+        "ZIPCode": "LS11AA077"
+      },
+      {
+        "CustID": 1002,
+        "FirstName": "Gangesh",
+        "LastName": "Chaurasiya",
+        "EmailId": "",
+        "Mobile": "0",
+        "City": "",
+        "State": "",
+        "Country": "",
+        "DOB": "",
+        "MaritalStatus": "",
+        "Address1": "",
+        "Address2": "",
+        "ZIPCode": ""
+      },
+      {
+        "CustID": 1003,
+        "FirstName": "Gangesh",
+        "LastName": "Chaurasiya",
+        "EmailId": "",
+        "Mobile": "0",
+        "City": "",
+        "State": "",
+        "Country": "",
+        "DOB": "",
+        "MaritalStatus": "",
+        "Address1": "",
+        "Address2": "",
+        "ZIPCode": ""
+      },
+      {
+        "CustID": 1004,
+        "FirstName": "Gangesh",
+        "LastName": "Chaurasiya",
+        "EmailId": "",
+        "Mobile": "0",
+        "City": "",
+        "State": "",
+        "Country": "",
+        "DOB": "",
+        "MaritalStatus": "",
+        "Address1": "",
+        "Address2": "",
+        "ZIPCode": "INUP201"
+      }
+    ],
+    "message": "7 customers found"
+  }
+}
+----------------------------------------
+[10/20/2025 11:39:10] [INFO]: CustServices class initialized
+[10/20/2025 11:39:10] [INFO]: GetCustomer method called for CustID: 81
+[10/20/2025 11:39:10] [INFO]: Customer data retrieved successfully - CustID: 81
+[10/20/2025 11:39:10] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "CustID": 81,
+    "FirstName": "Gk",
+    "LastName": "Chaurasiya",
+    "Address1": "",
+    "Address2": "",
+    "EmailID": "",
+    "Phone": 0,
+    "Mobile": 0,
+    "DOB": null,
+    "MaritalStatus": "Divorced",
+    "ZIPCode": "LS11AA077",
+    "City": "Leeds",
+    "State": "England",
+    "Country": "UK",
+    "Accounts": [
+      {
+        "AccNum": 1122,
+        "AccType": "Saving"
+      }
+    ]
+  }
+}
+----------------------------------------
+[10/20/2025 11:39:10] [INFO]: CustServices class destroyed
+[10/20/2025 11:39:14] [INFO]: TxnServices class initialized
+[10/20/2025 11:39:27] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "response_type": "success",
+    "total_records": 7,
+    "data": [
+      {
+        "CustID": 4,
+        "FirstName": "Gangesh",
+        "LastName": "Chaurasiya",
+        "EmailId": "gg@gmail.com",
+        "Mobile": "0",
+        "City": "",
+        "State": "Delhi",
+        "Country": "India",
+        "DOB": "",
+        "MaritalStatus": "Single",
+        "Address1": "wde3h",
+        "Address2": "sd",
+        "ZIPCode": ""
+      },
+      {
+        "CustID": 11,
+        "FirstName": "Ayush",
+        "LastName": "Chaurasiya",
+        "EmailId": "",
+        "Mobile": "0",
+        "City": "",
+        "State": "",
+        "Country": "",
+        "DOB": "",
+        "MaritalStatus": "",
+        "Address1": "",
+        "Address2": "",
+        "ZIPCode": ""
+      },
+      {
+        "CustID": 14,
+        "FirstName": "Gangesh",
+        "LastName": "Chaurasiya",
+        "EmailId": "gk@gmail.c",
+        "Mobile": "0",
+        "City": "New Delhi",
+        "State": "Delhi",
+        "Country": "India",
+        "DOB": "12\/12\/2004",
+        "MaritalStatus": "Single",
+        "Address1": "Noida",
+        "Address2": "Sec-63",
+        "ZIPCode": "110001086"
+      },
+      {
+        "CustID": 81,
+        "FirstName": "Gk",
+        "LastName": "Chaurasiya",
+        "EmailId": "",
+        "Mobile": "0",
+        "City": "Leeds",
+        "State": "England",
+        "Country": "UK",
+        "DOB": "",
+        "MaritalStatus": "Divorced",
+        "Address1": "",
+        "Address2": "",
+        "ZIPCode": "LS11AA077"
+      },
+      {
+        "CustID": 1002,
+        "FirstName": "Gangesh",
+        "LastName": "Chaurasiya",
+        "EmailId": "",
+        "Mobile": "0",
+        "City": "",
+        "State": "",
+        "Country": "",
+        "DOB": "",
+        "MaritalStatus": "",
+        "Address1": "",
+        "Address2": "",
+        "ZIPCode": ""
+      },
+      {
+        "CustID": 1003,
+        "FirstName": "Gangesh",
+        "LastName": "Chaurasiya",
+        "EmailId": "",
+        "Mobile": "0",
+        "City": "",
+        "State": "",
+        "Country": "",
+        "DOB": "",
+        "MaritalStatus": "",
+        "Address1": "",
+        "Address2": "",
+        "ZIPCode": ""
+      },
+      {
+        "CustID": 1004,
+        "FirstName": "Gangesh",
+        "LastName": "Chaurasiya",
+        "EmailId": "",
+        "Mobile": "0",
+        "City": "",
+        "State": "",
+        "Country": "",
+        "DOB": "",
+        "MaritalStatus": "",
+        "Address1": "",
+        "Address2": "",
+        "ZIPCode": "INUP201"
+      }
+    ],
+    "message": "7 customers found"
+  }
+}
+----------------------------------------
+[10/20/2025 11:39:36] [INFO]: CustServices class initialized
+[10/20/2025 11:39:36] [INFO]: GetCustomer method called for CustID: 81
+[10/20/2025 11:39:36] [INFO]: Customer data retrieved successfully - CustID: 81
+[10/20/2025 11:39:36] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "CustID": 81,
+    "FirstName": "Gk",
+    "LastName": "Chaurasiya",
+    "Address1": "",
+    "Address2": "",
+    "EmailID": "",
+    "Phone": 0,
+    "Mobile": 0,
+    "DOB": null,
+    "MaritalStatus": "Divorced",
+    "ZIPCode": "LS11AA077",
+    "City": "Leeds",
+    "State": "England",
+    "Country": "UK",
+    "Accounts": [
+      {
+        "AccNum": 1122,
+        "AccType": "Saving"
+      }
+    ]
+  }
+}
+----------------------------------------
+[10/20/2025 11:39:36] [INFO]: CustServices class destroyed
+[10/20/2025 11:39:42] [INFO]: AccountServices class initialized
+[10/20/2025 11:39:42] [INFO]: getAccountDetails - AcctNum: 1122
+[10/20/2025 11:39:42] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1122,
+    "CustId": 81,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "SBI55",
+    "TransferLimit": 1000000,
+    "Balance": 0
+  }
+}
+----------------------------------------
+[10/20/2025 11:39:42] [INFO]: AccountServices class destroyed
+[10/20/2025 11:39:43] [INFO]: TxnServices class initialized
+[10/20/2025 11:39:43] [INFO]: getTransactionHistoryFiltered called - AccNum: 1122, Filter: Deposit
+[10/20/2025 11:39:43] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "transaction_history": [
+    ],
+    "total_transactions": 0,
+    "account_number": "1122",
+    "filter_type": "Deposit"
+  }
+}
+----------------------------------------
+[10/20/2025 11:39:43] [INFO]: SUCCESS: Retrieved 0 transactions for AccNum: 1122, Filter: Deposit
+[10/20/2025 11:39:43] [INFO]: TxnServices class destroyed
+[10/20/2025 11:39:58] [INFO]: TxnServices class initialized
+[10/20/2025 11:39:58] [INFO]: saveTransaction called
+[10/20/2025 11:39:58] [INFO]: Processing DEPOSIT transaction for AccNum: 1122
+[10/20/2025 11:39:58] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "message": "DEPOSIT transaction completed successfully!",
+    "transaction_id": 204,
+    "transaction_type": "DEPOSIT",
+    "account_number": "1122",
+    "amount": "500000",
+    "previous_balance": "0",
+    "new_balance": "500000",
+    "transaction_date": "10\/20\/25",
+    "source": "Cash"
+  }
+}
+----------------------------------------
+[10/20/2025 11:39:58] [INFO]: SUCCESS: Transaction saved - TxnID: 204, Type: DEPOSIT, Amount: 500000
+[10/20/2025 11:40:00] [INFO]: TxnServices class destroyed
+[10/20/2025 11:40:00] [INFO]: AccountServices class initialized
+[10/20/2025 11:40:00] [INFO]: getAccountDetails - AcctNum: 1122
+[10/20/2025 11:40:00] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1122,
+    "CustId": 81,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "SBI55",
+    "TransferLimit": 1000000,
+    "Balance": 500000
+  }
+}
+----------------------------------------
+[10/20/2025 11:40:00] [INFO]: TxnServices class initialized
+[10/20/2025 11:40:00] [INFO]: getTransactionHistoryFiltered called - AccNum: 1122, Filter: Deposit
+[10/20/2025 11:40:00] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "transaction_history": [
+      {
+        "txn_id": "204",
+        "txn_date": "10\/20\/25",
+        "account_number": "1122",
+        "txn_detail": "Cash",
+        "withdraw_amount": "0.00",
+        "deposit_amount": "500000",
+        "balance": "500000",
+        "txn_type": "DEPOSIT"
+      }
+    ],
+    "total_transactions": 1,
+    "account_number": "1122",
+    "filter_type": "Deposit"
+  }
+}
+----------------------------------------
+[10/20/2025 11:40:00] [INFO]: SUCCESS: Retrieved 1 transactions for AccNum: 1122, Filter: Deposit
+[10/20/2025 11:40:00] [INFO]: TxnServices class destroyed
+[10/20/2025 11:40:01] [INFO]: AccountServices class destroyed
+[10/20/2025 11:40:37] [INFO]: TxnServices class initialized
+[10/20/2025 11:40:37] [INFO]: saveTransaction called
+[10/20/2025 11:40:37] [INFO]: Processing DEPOSIT transaction for AccNum: 1122
+[10/20/2025 11:40:37] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "message": "DEPOSIT transaction completed successfully!",
+    "transaction_id": 20,
+    "transaction_type": "DEPOSIT",
+    "account_number": "1122",
+    "amount": "120000",
+    "previous_balance": "500000",
+    "new_balance": "620000",
+    "transaction_date": "10\/20\/25",
+    "source": "UPI"
+  }
+}
+----------------------------------------
+[10/20/2025 11:40:37] [INFO]: SUCCESS: Transaction saved - TxnID: 20, Type: DEPOSIT, Amount: 120000
+[10/20/2025 11:40:39] [INFO]: TxnServices class destroyed
+[10/20/2025 11:40:39] [INFO]: AccountServices class initialized
+[10/20/2025 11:40:39] [INFO]: getAccountDetails - AcctNum: 1122
+[10/20/2025 11:40:39] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1122,
+    "CustId": 81,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "SBI55",
+    "TransferLimit": 1000000,
+    "Balance": 620000
+  }
+}
+----------------------------------------
+[10/20/2025 11:40:39] [INFO]: TxnServices class initialized
+[10/20/2025 11:40:39] [INFO]: getTransactionHistoryFiltered called - AccNum: 1122, Filter: Deposit
+[10/20/2025 11:40:39] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "transaction_history": [
+      {
+        "txn_id": "204",
+        "txn_date": "10\/20\/25",
+        "account_number": "1122",
+        "txn_detail": "Cash",
+        "withdraw_amount": "0.00",
+        "deposit_amount": "500000",
+        "balance": "500000",
+        "txn_type": "DEPOSIT"
+      },
+      {
+        "txn_id": "20",
+        "txn_date": "10\/20\/25",
+        "account_number": "1122",
+        "txn_detail": "UPI",
+        "withdraw_amount": "0.00",
+        "deposit_amount": "120000",
+        "balance": "620000",
+        "txn_type": "DEPOSIT"
+      }
+    ],
+    "total_transactions": 2,
+    "account_number": "1122",
+    "filter_type": "Deposit"
+  }
+}
+----------------------------------------
+[10/20/2025 11:40:39] [INFO]: SUCCESS: Retrieved 2 transactions for AccNum: 1122, Filter: Deposit
+[10/20/2025 11:40:39] [INFO]: TxnServices class destroyed
+[10/20/2025 11:40:40] [INFO]: AccountServices class destroyed
+[10/20/2025 11:40:53] [INFO]: AccountServices class initialized
+[10/20/2025 11:40:53] [INFO]: getAccountDetails - AcctNum: 1122
+[10/20/2025 11:40:53] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1122,
+    "CustId": 81,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "SBI55",
+    "TransferLimit": 1000000,
+    "Balance": 620000
+  }
+}
+----------------------------------------
+[10/20/2025 11:40:53] [INFO]: AccountServices class destroyed
+[10/20/2025 11:40:54] [INFO]: TxnServices class initialized
+[10/20/2025 11:40:54] [INFO]: getTransactionHistoryFiltered called - AccNum: 1122, Filter: Deposit
+[10/20/2025 11:40:54] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "transaction_history": [
+      {
+        "txn_id": "204",
+        "txn_date": "10\/20\/25",
+        "account_number": "1122",
+        "txn_detail": "Cash",
+        "withdraw_amount": "0.00",
+        "deposit_amount": "500000",
+        "balance": "500000",
+        "txn_type": "DEPOSIT"
+      },
+      {
+        "txn_id": "20",
+        "txn_date": "10\/20\/25",
+        "account_number": "1122",
+        "txn_detail": "UPI",
+        "withdraw_amount": "0.00",
+        "deposit_amount": "120000",
+        "balance": "620000",
+        "txn_type": "DEPOSIT"
+      }
+    ],
+    "total_transactions": 2,
+    "account_number": "1122",
+    "filter_type": "Deposit"
+  }
+}
+----------------------------------------
+[10/20/2025 11:40:54] [INFO]: SUCCESS: Retrieved 2 transactions for AccNum: 1122, Filter: Deposit
+[10/20/2025 11:40:54] [INFO]: TxnServices class destroyed
+[10/20/2025 11:41:16] [INFO]: TxnServices class initialized
+[10/20/2025 11:41:16] [INFO]: getTransactionHistoryFiltered called - AccNum: 1122, Filter: Deposit
+[10/20/2025 11:41:16] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "transaction_history": [
+      {
+        "txn_id": "204",
+        "txn_date": "10\/20\/25",
+        "account_number": "1122",
+        "txn_detail": "Cash",
+        "withdraw_amount": "0.00",
+        "deposit_amount": "500000",
+        "balance": "500000",
+        "txn_type": "DEPOSIT"
+      },
+      {
+        "txn_id": "20",
+        "txn_date": "10\/20\/25",
+        "account_number": "1122",
+        "txn_detail": "UPI",
+        "withdraw_amount": "0.00",
+        "deposit_amount": "120000",
+        "balance": "620000",
+        "txn_type": "DEPOSIT"
+      }
+    ],
+    "total_transactions": 2,
+    "account_number": "1122",
+    "filter_type": "Deposit"
+  }
+}
+----------------------------------------
+[10/20/2025 11:41:16] [INFO]: SUCCESS: Retrieved 2 transactions for AccNum: 1122, Filter: Deposit
+[10/20/2025 11:41:16] [INFO]: TxnServices class destroyed
+[10/20/2025 11:42:02] [INFO]: CustServices class initialized
+[10/20/2025 11:42:02] [INFO]: GetCustomer method called for CustID: 81
+[10/20/2025 11:42:02] [INFO]: Customer data retrieved successfully - CustID: 81
+[10/20/2025 11:42:02] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "CustID": 81,
+    "FirstName": "Gk",
+    "LastName": "Chaurasiya",
+    "Address1": "",
+    "Address2": "",
+    "EmailID": "",
+    "Phone": 0,
+    "Mobile": 0,
+    "DOB": null,
+    "MaritalStatus": "Divorced",
+    "ZIPCode": "LS11AA077",
+    "City": "Leeds",
+    "State": "England",
+    "Country": "UK",
+    "Accounts": [
+      {
+        "AccNum": 1122,
+        "AccType": "Saving"
+      }
+    ]
+  }
+}
+----------------------------------------
+[10/20/2025 11:42:02] [INFO]: AccountServices class initialized
+[10/20/2025 11:42:02] [INFO]: getAccountDetails - AcctNum: 1122
+[10/20/2025 11:42:02] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1122,
+    "CustId": 81,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "SBI55",
+    "TransferLimit": 1000000,
+    "Balance": 620000
+  }
+}
+----------------------------------------
+[10/20/2025 11:42:03] [INFO]: AccountServices class destroyed
+[10/20/2025 11:42:13] [INFO]: AccountServices class initialized
+[10/20/2025 11:42:13] [INFO]: updateAccount - Start
+[10/20/2025 11:42:13] [INFO]: updateSavingAccount - AcctNum: 1122
+[10/20/2025 11:42:13] [INFO]: Saving account updated - AcctNum: 1122
+[10/20/2025 11:42:13] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1122,
+    "Updated": true
+  }
+}
+----------------------------------------
+[10/20/2025 11:42:13] [INFO]: updateAccount - Success
+[10/20/2025 11:42:13] [INFO]: AccountServices class destroyed
+[10/20/2025 11:42:14] [INFO]: CustServices class destroyed
+[10/20/2025 11:42:15] [INFO]: AccountServices class initialized
+[10/20/2025 11:42:15] [INFO]: getAccountDetails - AcctNum: 1122
+[10/20/2025 11:42:15] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "AcctNum": 1122,
+    "CustId": 81,
+    "AccountType": "Saving",
+    "AccountSubType": "Regular",
+    "BranchCode": "UPI45",
+    "TransferLimit": 1000000,
+    "Balance": 620000
+  }
+}
+----------------------------------------
+[10/20/2025 11:42:16] [INFO]: AccountServices class destroyed
+[10/20/2025 11:42:16] [INFO]: TxnServices class initialized
+[10/20/2025 11:42:16] [INFO]: getTransactionHistoryFiltered called - AccNum: 1122, Filter: Deposit
+[10/20/2025 11:42:16] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "transaction_history": [
+      {
+        "txn_id": "204",
+        "txn_date": "10\/20\/25",
+        "account_number": "1122",
+        "txn_detail": "Cash",
+        "withdraw_amount": "0.00",
+        "deposit_amount": "500000",
+        "balance": "500000",
+        "txn_type": "DEPOSIT"
+      },
+      {
+        "txn_id": "20",
+        "txn_date": "10\/20\/25",
+        "account_number": "1122",
+        "txn_detail": "UPI",
+        "withdraw_amount": "0.00",
+        "deposit_amount": "120000",
+        "balance": "620000",
+        "txn_type": "DEPOSIT"
+      }
+    ],
+    "total_transactions": 2,
+    "account_number": "1122",
+    "filter_type": "Deposit"
+  }
+}
+----------------------------------------
+[10/20/2025 11:42:16] [INFO]: SUCCESS: Retrieved 2 transactions for AccNum: 1122, Filter: Deposit
+[10/20/2025 11:42:16] [INFO]: TxnServices class destroyed
+[10/22/2025 08:36:01] [INFO]: CustServices class destroyed
+[10/31/2025 20:13:07] [INFO]: CustServices class initialized
+[10/31/2025 20:13:10] [INFO]: CustServices class initialized
+[10/31/2025 20:13:11] [INFO]: GetCustomer method called for CustID: 4
+[10/31/2025 20:13:11] [INFO]: Customer data retrieved successfully - CustID: 4
+[10/31/2025 20:13:11] [INFO]: 
+{
+  "response_type": "success",
+  "error": {
+    "error_msg": "",
+    "error_line": "",
+    "error_program": ""
+  },
+  "data": {
+    "status": "success",
+    "CustID": 4,
+    "FirstName": "Gangesh",
+    "LastName": "Chaurasiya",
+    "Address1": "wde3h",
+    "Address2": "sd",
+    "EmailID": "gg@gmail.com",
+    "Phone": 222455,
+    "Mobile": 0,
+    "DOB": null,
+    "MaritalStatus": "Single",
+    "ZIPCode": null,
+    "City": null,
+    "State": "Delhi",
+    "Country": "India",
+    "Accounts": [
+      {
+        "AccNum": 1092,
+        "AccType": "Loan"
+      },
+      {
+        "AccNum": 1110,
+        "AccType": "Saving"
+      },
+      {
+        "AccNum": 1111,
+        "AccType": "Loan"
+      },
+      {
+        "AccNum": 1115,
+        "AccType": "Saving"
+      }
+    ]
+  }
+}
+----------------------------------------
+[10/31/2025 20:13:11] [INFO]: CustServices class destroyed
+[10/31/2025 20:13:14] [INFO]: CustServices class initialized
+[10/31/2025 20:13:19] [INFO]: CustServices class destroyed
+[10/31/2025 20:13:19] [INFO]: CustServices class destroyed

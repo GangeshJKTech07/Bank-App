@@ -1,0 +1,81 @@
+[INFO]: TxnServices: Service initialized
+[INFO]: getTransactionHistoryFiltered: Method called for Account: 1025, Filter: Deposit
+[INFO]: getTransactionHistoryFiltered: Account 1025 found, retrieving transactions
+[INFO]: getTransactionHistoryFiltered: Retrieved 1 transaction(s) for Account 1025 with filter Deposit
+[INFO]: TxnServices: Service initialized
+[INFO]: getTransactionHistoryFiltered: Method called for Account: 1025, Filter: All
+[INFO]: getTransactionHistoryFiltered: Account 1025 found, retrieving transactions
+[INFO]: getTransactionHistoryFiltered: Retrieved 5 transaction(s) for Account 1025 with filter All
+[INFO]: TxnServices: Service initialized
+[INFO]: saveTransaction: Method called
+[INFO]: saveTransaction: Processing WITHDRAW for Account 1025, Amount: 1000
+[INFO]: saveTransaction: Current balance for Account 1025: 45000
+[INFO]: saveTransaction: Updated balance for Account 1025: 44000
+[INFO]: saveTransaction: Transaction 111 saved successfully for Account 1025
+[INFO]: CustServices: Service initialized
+[INFO]: CustServices: Service initialized
+[INFO]: GetCustomer: Method called for CustID: 4
+[INFO]: GetCustomer: Customer 4 found: Gangesh Chaurasiya
+[INFO]: GetCustomer: Retrieved customer 4 with 4 account(s)
+[INFO]: CustServices: Service initialized
+[INFO]: AddCustomer: Method called
+[INFO]: AddCustomer: Creating new customer: Ayush Kumar, CustID: 12
+[INFO]: AddCustomer: Customer 12 created successfully
+[INFO]: CustServices: Service initialized
+[INFO]: GetCustomer: Method called for CustID: 12
+[INFO]: GetCustomer: Customer 12 found: Ayush Kumar
+[INFO]: GetCustomer: Retrieved customer 12 with 0 account(s)
+[INFO]: CustServices: Service initialized
+[INFO]: GetCustomer: Method called for CustID: 12
+[INFO]: GetCustomer: Customer 12 found: Ayush Kumar
+[INFO]: GetCustomer: Retrieved customer 12 with 0 account(s)
+[INFO]: GetCustomer: Method called for CustID: 12
+[INFO]: GetCustomer: Customer 12 found: Ayush Kumar
+[INFO]: GetCustomer: Retrieved customer 12 with 0 account(s)
+[INFO]: CustServices: Service initialized
+[INFO]: GetCustomer: Method called for CustID: 12
+[INFO]: GetCustomer: Customer 12 found: Ayush Kumar
+[INFO]: GetCustomer: Retrieved customer 12 with 1 account(s)
+[INFO]: GetCustomer: Method called for CustID: 12
+[INFO]: GetCustomer: Customer 12 found: Ayush Kumar
+[INFO]: GetCustomer: Retrieved customer 12 with 1 account(s)
+[INFO]: GetCustomer: Method called for CustID: 12
+[INFO]: GetCustomer: Customer 12 found: Ayush Kumar
+[INFO]: GetCustomer: Retrieved customer 12 with 1 account(s)
+[INFO]: CustServices: Service initialized
+[INFO]: GetCustomer: Method called for CustID: 12
+[INFO]: GetCustomer: Customer 12 found: Ayush Kumar
+[INFO]: GetCustomer: Retrieved customer 12 with 1 account(s)
+[INFO]: GetCustomer: Method called for CustID: 12
+[INFO]: GetCustomer: Customer 12 found: Ayush Kumar
+[INFO]: GetCustomer: Retrieved customer 12 with 1 account(s)
+[INFO]: CustServices: Service initialized
+[INFO]: GetCustomer: Method called for CustID: 12
+[INFO]: GetCustomer: Customer 12 found: Ayush Kumar
+[INFO]: GetCustomer: Retrieved customer 12 with 2 account(s)
+[INFO]: TxnServices: Service initialized
+[INFO]: getLoanEMIHistory: Method called for Loan Account: 1047
+[INFO]: getLoanEMIHistory: Loan Account 1047 found, retrieving EMI history
+[INFO]: getLoanEMIHistory: Retrieved 0 EMI record(s) for Loan Account 1047
+[INFO]: CustServices: Service initialized
+[INFO]: CustServices: Service initialized
+[INFO]: GetCustomer: Method called for CustID: 4
+[INFO]: GetCustomer: Customer 4 found: Gangesh Chaurasiya
+[INFO]: GetCustomer: Retrieved customer 4 with 4 account(s)
+[INFO]: TxnServices: Service initialized
+[INFO]: getTransactionHistoryFiltered: Method called for Account: 1025, Filter: Deposit
+[INFO]: getTransactionHistoryFiltered: Account 1025 found, retrieving transactions
+[INFO]: getTransactionHistoryFiltered: Retrieved 1 transaction(s) for Account 1025 with filter Deposit
+[INFO]: CustServices: Service initialized
+[INFO]: GetCustomer: Method called for CustID: 12
+[INFO]: GetCustomer: Customer 12 found: Ayush Kumar
+[INFO]: GetCustomer: Retrieved customer 12 with 2 account(s)
+[INFO]: CustServices: Service initialized
+[INFO]: CustServices: Service initialized
+[INFO]: GetCustomer: Method called for CustID: 12
+[INFO]: GetCustomer: Customer 12 found: Ayush Kumar
+[INFO]: GetCustomer: Retrieved customer 12 with 2 account(s)
+[INFO]: TxnServices: Service initialized
+[INFO]: getTransactionHistoryFiltered: Method called for Account: 1037, Filter: Deposit
+[INFO]: getTransactionHistoryFiltered: Account 1037 found, retrieving transactions
+[INFO]: getTransactionHistoryFiltered: Retrieved 2 transaction(s) for Account 1037 with filter Deposit

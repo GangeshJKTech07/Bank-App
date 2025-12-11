@@ -1,0 +1,29 @@
+4 1026 1
+4 1027 1
+4 1028 4
+4 1029 1
+4 1030 1
+4 1031 1
+4 1032 1
+4 1033 1
+4 1034 1
+4 1035 1
+4 1036 1
+4 1037 2
+4 1022 1
+4 1023 1
+4 1024 1
+4 1025 1
+4 1021 4
+.
+PSC
+filename=CustomerAccounts
+records=0000000000017
+ldbname=Bank_DB
+timestamp=2025/09/29-10:31:24
+numformat=44,46
+dateformat=mdy-1950
+map=NO-MAP
+cpstream=ISO8859-1
+.
+0000000173
